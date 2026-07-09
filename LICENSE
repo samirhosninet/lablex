@@ -1,0 +1,57 @@
+LabLex Source-Available Non-Commercial Evaluation License
+
+Copyright (c) 2025 LabLex Contributors
+
+This license grants you a worldwide, royalty-free, non-exclusive license to use,
+copy, modify, and distribute the LabLex software (the "Software") solely for
+evaluation and non-commercial purposes.
+
+1. Permitted Uses
+You may:
+- Use the Software for evaluation, testing, and review purposes
+- Copy, modify, and create derivative works for non-commercial purposes
+- Distribute copies of the Software for non-commercial evaluation
+- Use the Software for hackathon judging and TestSprite evaluation
+
+2. Prohibited Uses (without separate written permission)
+You may NOT:
+- Use the Software for commercial purposes
+- Resell, sublicense, or redistribute the Software as a competing product
+- Offer the Software as a hosted service (SaaS) or commercial derivative
+- Use the LabLex name, brand, or trademarks for promotional purposes
+- Remove or alter this license notice or copyright notices
+
+3. TestSprite Evidence
+TestSprite evidence artifacts generated during evaluation (trace.json, verdict.json,
+failure bundles, timestamps) are governed by this license and may only be used
+for evaluation purposes.
+
+4. Attribution
+You must retain this license notice, copyright notice, and any other notices
+in all copies or substantial portions of the Software.
+
+5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+6. Limitation of Liability
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+7. Termination
+This license terminates automatically if you breach any of its terms.
+Upon termination, you must cease all use and destroy all copies of the Software.
+
+8. Governing Law
+This license shall be governed by the laws of the jurisdiction of the
+copyright holder, without regard to conflict of law principles.
