@@ -23,9 +23,9 @@ def seed_db():
         user = db.query(User).filter(User.email == "admin@lablex.ai").first()
         if not user:
             user = User(
-                email="admin@lablex.ai",
-                hashed_password=get_password_hash("adminpassword"),
-                name="System Admin"
+            email="admin@lablex.ai",
+            hashed_password=get_password_hash("admin"),
+            name="System Admin"
             )
             db.add(user)
             db.commit()
